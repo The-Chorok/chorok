@@ -4,9 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{% if page.title %}{{ page.title }} — {% endif %}&lt;{{ site.title }}&gt;</title>
 {% seo title=false %}
-{%- if site.google_site_verification != "" and site.google_site_verification %}
-<meta name="google-site-verification" content="{{ site.google_site_verification }}" />
-{%- endif %}
+{%- comment %} 구글 확인 코드는 위 seo 태그가 _config.yml 의 google_site_verification 으로 넣어 줌 {% endcomment %}
 {%- if site.naver_site_verification != "" and site.naver_site_verification %}
 <meta name="naver-site-verification" content="{{ site.naver_site_verification }}" />
 {%- endif %}
