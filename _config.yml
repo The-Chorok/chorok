@@ -1,0 +1,57 @@
+# <초록> 사이트 설정
+# 바꾸면 사이트 전체에 반영돼요. 잘 모르겠으면 건드리지 않아도 됩니다.
+
+title: 초록
+tagline: 각자의 사정, 우리의 사유
+description: 각자의 사정, 우리의 사유 — READING · LIFE · STORY
+lang: ko_KR
+timezone: Asia/Seoul
+url: https://the-chorok.github.io
+baseurl: /chorok
+# 날짜가 미래인 글도 바로 공개 (숨기려면 published: false)
+future: true
+copyright: © 2026 초록 Magazine
+
+# 공유 미리보기(카톡·SNS)에 기본으로 쓰는 그림
+image: /assets/images/og-default.png
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# 글(stories)과 호(issues): 주소는 예전과 같게 /stories/story01.html, /issues/vol01.html
+collections:
+  stories:
+    output: true
+    permalink: /stories/:name:output_ext
+  issues:
+    output: true
+    permalink: /issues/:name:output_ext
+
+defaults:
+  - scope:
+      path: ""
+      type: stories
+    values:
+      layout: story
+      nav: stories
+  - scope:
+      path: ""
+      type: issues
+    values:
+      layout: issue
+      nav: chorok
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  # 따옴표·말줄임표를 쓴 그대로 두기 (자동으로 바꾸지 않음)
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols: { hellip: "...", mdash: "---", ndash: "--", laquo: "<<", raquo: ">>", laquo_space: "<< ", raquo_space: " >>" }
+
+# 사이트에 올리지 않는 파일
+exclude:
+  - README.md
+  - 글쓰기.md
+  - _templates

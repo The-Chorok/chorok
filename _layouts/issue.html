@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{%- assign issue_stories = site.stories | where: "issue", page.vol | sort: "number" %}
+<section class="issue-cover-page">
+  <p class="section-label">CHOROK MAGAZINE</p>
+  <img src="{{ page.cover | relative_url }}" class="issue-cover-large" alt="{{ page.title }} 표지">
+  <p class="issue-cover-title">{{ page.label }}</p>
+  <p>{{ page.subtitle }}</p>
+</section>
+
+<section class="article-page">
+  <p class="section-label">EDITOR'S NOTE</p>
+  <h2>{{ page.note_title }}</h2>
+{{ content }}
+</section>
+
+<section class="issue-contents">
+  <p class="section-label">CONTENTS</p>
+  <h2>{{ page.contents_title | default: "이번 호" }}</h2>
+  {%- for story in issue_stories %}
+  <a href="{{ story.url | relative_url }}"><span>{{ story.number }}</span>{{ story.title }}</a>
+  {%- else %}
+  <p class="empty-note">아직 글이 없어요.</p>
+  {%- endfor %}
+</section>
+
+<section class="article-page">
+  <p class="section-label">END</p>
+  <h2>{{ page.end_title }}</h2>
+  {%- if page.end_text %}<p>{{ page.end_text }}</p>{% endif %}
+</section>

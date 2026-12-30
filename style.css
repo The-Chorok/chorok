@@ -723,3 +723,25 @@ a{
     max-width:100% !important;
   }
 }
+
+
+/* =========================
+   MARKDOWN 글 (Jekyll)
+   ## 소제목 = 예전 초록 굵은 글씨와 같은 모양
+========================= */
+
+.story-body h2{
+  font-size:18px;
+  font-weight:700;
+  line-height:1.8;
+  color:var(--green);
+  margin:45px 0;
+}
+
+.story-body blockquote p{
+  margin:0;
+}
+
+.empty-note{
+  color:var(--muted);
+}
