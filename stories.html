@@ -4,7 +4,7 @@ nav: stories
 title: 이야기
 description: 삶과 생의 소소사소
 ---
-{%- assign stories = site.stories | sort: "number" %}
+{%- assign stories = site.stories | sort: "date" | reverse %}
 <section class="category-header">
   <p class="section-label">STORIES</p>
   <h1>이야기</h1>

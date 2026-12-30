@@ -4,7 +4,7 @@ nav: home
 ---
 {%- assign issues = site.issues | sort: "number" %}
 {%- assign latest = issues | last %}
-{%- assign stories = site.stories | sort: "number" %}
+{%- assign stories = site.stories | sort: "date" | reverse %}
 <section class="home-cover"><div class="cover-meta">Three-Leaf Happiness</div>
   <div class="cover-center"><img src="{{ '/logo.svg' | relative_url }}" class="cover-logo" alt="초록">
     <p class="cover-subtitle">{{ site.tagline }}</p></div>
@@ -26,7 +26,7 @@ nav: home
     <a href="{{ '/stories.html' | relative_url }}" class="text-link">VIEW ALL →</a></div>
 
 <div class="story-preview-grid">
-  {%- for story in stories %}
+  {%- for story in stories limit: 2 %}
   <article class="story-preview"><div class="story-number">{{ story.number }}</div>
     <h3>{{ story.title }}</h3>
     <p>{{ story.description }}</p>
