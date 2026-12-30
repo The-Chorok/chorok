@@ -12,6 +12,10 @@ baseurl: /chorok
 future: true
 copyright: © 2026 초록 Magazine
 
+# 검색 등록 확인 코드 (Google Search Console, 네이버 서치어드바이저)
+google_site_verification: I9PIA1yvP0mWbp02B8ZIraMZf2kRLKGu09t-yi2jaW8
+naver_site_verification: ""
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
