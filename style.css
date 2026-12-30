@@ -745,3 +745,40 @@ a{
 .empty-note{
   color:var(--muted);
 }
+
+
+/* =========================
+   글꼴 정리 (디자인 A안, 2026-12)
+   본문·제목: Noto Serif KR / 작은 라벨: Pretendard
+   글꼴 파일은 _layouts/default.html 의 <head>에서 불러옴
+========================= */
+
+body{
+  font-family:"Noto Serif KR",Georgia,serif;
+}
+
+.section-label,.text-link,.category-nav a,.cover-meta,.cover-bottom,.menu-label,
+.story-number,.story-date,.issue-date,.story-category,.story-card-number,
+.story-preview a,.story-body .essay-image figcaption{
+  font-family:Pretendard,Arial,sans-serif;
+}
+
+.home-intro h1,.category-header h1,.story-article-header h1,
+.section-heading h2,.story-card h2{
+  font-weight:500;
+  letter-spacing:-.02em;
+}
+
+.story-preview h3{
+  font-weight:500;
+  letter-spacing:-.01em;
+}
+
+.story-body p,.story-body blockquote{
+  font-size:17px;
+  line-height:1.95;
+}
+
+.story-body blockquote{
+  color:#45463f;
+}
