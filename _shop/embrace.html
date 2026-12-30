@@ -1,0 +1,76 @@
+---
+title: Embrace
+kind: NOTEBOOK
+description: 벨벳처럼 보송한 무광 표지, 실이 그대로 보이는 노트.
+price: 가격 미정
+date: 2026-12-31
+folder: embrace
+cover: /assets/images/shop/embrace/hero-pomegranate.webp
+cover_alt: 큰 노트 위에 작은 노트를 포갠 모습, 석류
+hero_alt: 큰 노트 위에 작은 노트를 포갠 모습
+image: /assets/images/shop/embrace/og.jpg
+# 프리오더 신청 주소(구글폼 등)를 따옴표 안에 넣으면 버튼이 '프리오더 신청하기'로 바뀌어요
+preorder_url: ""
+colors:
+  - { id: pomegranate, name: 석류, dot: "#f4606c" }
+  - { id: mango, name: 망고, dot: "#ffdb1f" }
+  - { id: cream, name: 크림, dot: "#f1e8d6" }
+  - { id: black, name: 블랙, dot: "#232325" }
+---
+{%- assign dir = '/assets/images/shop/embrace/' | relative_url %}
+<section class="product-body">
+  <div class="product-row">
+    <img data-shot="touch" src="{{ dir }}touch-pomegranate.webp" alt="무광 표지 오른쪽 위에 한 글자씩 세로로 눌러 새긴 EMBRACE" loading="lazy">
+    <div>
+      <h2>빛을 머금는 보송한 표지</h2>
+      <p>표지에 소프트 터치 코팅을 입혀 벨벳처럼 부드럽습니다. 미세한 결이 빛을 흩어 번들거림 없이 차분합니다.</p>
+      <p>오른쪽 위에는 이름을 한 글자씩 내려 새겼습니다. 잉크 없이 그림자로만 읽힙니다.</p>
+    </div>
+  </div>
+
+  <div class="product-row">
+    <img data-shot="spine" src="{{ dir }}spine-pomegranate.webp" alt="종이 묶음과 실이 그대로 드러난 책등" loading="lazy">
+    <div>
+      <h2>실이 종이를 안은 책등</h2>
+      <p>책등을 덮지 않은 노출제본입니다. 접은 종이 묶음을 실로 꿰맨 자리가 그대로 드러납니다.</p>
+      <p>책등이 뻣뻣하지 않아 어느 쪽을 펴도 평평하게 펼쳐집니다.</p>
+    </div>
+  </div>
+
+  <div>
+    <h2>무지와 모눈</h2>
+    <div class="product-pair">
+      <figure><img data-shot="blank" src="{{ dir }}blank-pomegranate.webp" alt="펼친 무지 속지와 가름끈" loading="lazy"><figcaption>무지</figcaption></figure>
+      <figure><img data-shot="grid" src="{{ dir }}grid-pomegranate.webp" alt="펼친 모눈 속지와 가름끈" loading="lazy"><figcaption>모눈</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="product-row">
+    <div class="product-sizes">
+      <figure><img data-shot="front" src="{{ dir }}front-pomegranate.webp" alt="A5 크기 앞표지" loading="lazy"><figcaption>A5<br>148 × 210mm</figcaption></figure>
+      <figure><img data-shot="frontS" src="{{ dir }}frontS-pomegranate.webp" alt="패스포트 크기 앞표지" loading="lazy"><figcaption>패스포트<br>88 × 125mm</figcaption></figure>
+    </div>
+    <div>
+      <h2>두 가지 크기</h2>
+      <p>책상에서 넉넉하게 쓰는 A5와, 여권만 해서 주머니에 넣고 다니는 패스포트입니다.</p>
+    </div>
+  </div>
+
+  <div class="product-lineup product-lineup-4">
+    <h2>네 가지 색</h2>
+    <ul>{% for c in page.colors %}<li><img src="{{ dir }}front-{{ c.id }}.webp" alt="{{ c.name }} 앞표지" loading="lazy"><span>{{ c.name }}</span></li>{% endfor %}</ul>
+  </div>
+
+  <div class="product-spec">
+    <h2>제품 정보</h2>
+    <dl>
+      <div><dt>크기</dt><dd>A5 (148 × 210mm), 패스포트 (88 × 125mm)</dd></div>
+      <div><dt>표지</dt><dd>소프트 터치 무광 코팅, 둥근 모서리, 오른쪽 위 EMBRACE 세로 음각</dd></div>
+      <div><dt>속지</dt><dd>무지, 모눈</dd></div>
+      <div><dt>제본</dt><dd>실제본, 노출제본</dd></div>
+      <div><dt>구성</dt><dd>가름끈</dd></div>
+      <div><dt>가격</dt><dd>{{ page.price }}</dd></div>
+    </dl>
+    <p class="product-note">사진은 제작 전에 만든 3D 이미지입니다. 실제 제품은 색과 질감이 다를 수 있고, 세부 사양은 제작하면서 조금 바뀔 수 있습니다.</p>
+  </div>
+</section>

@@ -1089,6 +1089,38 @@ body{
   filter:drop-shadow(0 10px 14px rgba(38,39,34,.22));
 }
 
+.product-lineup.product-lineup-4 ul{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+
+.product-page figure{
+  margin:0;
+}
+
+.product-page figcaption{
+  margin-top:12px;
+  font-size:15px;
+  line-height:1.6;
+}
+
+.product-pair{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:3vw;
+}
+
+/* 두 크기를 실제 비율대로 나란히 */
+.product-sizes{
+  display:grid;
+  grid-template-columns:minmax(0,620fr) minmax(0,380fr);
+  gap:24px;
+  max-width:560px;
+}
+
+.product-sizes img{
+  filter:drop-shadow(0 10px 14px rgba(38,39,34,.2));
+}
+
 .product-spec dl{
   margin:0;
   border-top:1px solid var(--ink);
@@ -1143,7 +1175,12 @@ body{
     order:0;
   }
 
-  .product-lineup ul{
+  .product-pair{
+    grid-template-columns:minmax(0,1fr);
+    gap:30px;
+  }
+
+  .product-lineup ul,.product-lineup.product-lineup-4 ul{
     grid-template-columns:repeat(2,minmax(0,1fr));
     gap:30px;
   }

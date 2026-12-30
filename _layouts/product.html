@@ -3,7 +3,7 @@ layout: default
 ---
 {%- assign first = page.colors | first %}
 {%- assign base = '/assets/images/shop/' | append: page.folder | append: '/' | relative_url %}
-<article class="product-page" id="product" data-base="{{ base }}">
+<article class="product-page" id="product" data-base="{{ base }}" data-hero-alt="{{ page.hero_alt }}">
   <section class="product-top">
     <img class="product-hero" data-shot="hero" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt }}">
     <div class="product-info">
@@ -35,7 +35,7 @@ layout: default
     document.getElementById("colorName").textContent=b.dataset.name;
     shots.forEach(i=>{i.src=product.dataset.base+i.dataset.shot+"-"+b.dataset.color+".webp";});
     const hero=product.querySelector(".product-hero");
-    hero.alt="벽에 기댄 노트와 책상 위에 놓인 노트, "+b.dataset.name;
+    hero.alt=product.dataset.heroAlt+", "+b.dataset.name;
   }));
 }
 </script>
