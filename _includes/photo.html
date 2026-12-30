@@ -1,0 +1,10 @@
+{%- comment -%}
+  글 안에 사진 넣기:
+  {% include photo.html file="essay01_001.jpg" alt="사진 설명" %}
+  사진 아래 작은 설명까지 넣으려면 caption="설명 글" 을 덧붙이기
+  사진 파일은 assets/images/essay/ 폴더에 올리기
+{%- endcomment -%}
+<figure class="essay-image">
+  <img src="{{ '/assets/images/essay/' | append: include.file | relative_url }}" alt="{{ include.alt }}" loading="lazy">
+  {%- if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

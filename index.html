@@ -1,46 +1,35 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>&lt;초록&gt; — Home</title><link rel="stylesheet" href="style.css">
-</head>
-  
-<body>
-<header class="site-header"><a href="index.html" class="brand"><img src="logo.svg" alt="초록 로고"><span>초록</span></a>
-<button class="menu-button" id="menuButton" aria-label="메뉴 열기"><span></span><span></span><span></span></button></header>
-<nav class="category-nav"><a href="index.html" class="active">Home</a><a href="chorok.html">초록</a><a href="stories.html">이야기</a></nav>
-<aside class="side-menu" id="sideMenu"><div class="side-menu-inner"><p class="menu-label">MENU</p>
-<a href="index.html">Home</a><a href="chorok.html">초록</a><a href="stories.html">이야기</a><hr>
-<p class="menu-label">ARCHIVE</p><a href="issues/vol01.html">VOL.01</a><a href="issues/vol02.html">VOL.02</a></div></aside>
-<div class="menu-overlay" id="menuOverlay"></div>
-  
-<main>
+---
+layout: default
+nav: home
+---
+{%- assign issues = site.issues | sort: "number" %}
+{%- assign latest = issues | last %}
+{%- assign stories = site.stories | sort: "number" %}
 <section class="home-cover"><div class="cover-meta">Three-Leaf Happiness</div>
-  <div class="cover-center"><img src="logo.svg" class="cover-logo" alt="초록">
-    <p class="cover-subtitle">각자의 사정, 우리의 사유</p></div>
+  <div class="cover-center"><img src="{{ '/logo.svg' | relative_url }}" class="cover-logo" alt="초록">
+    <p class="cover-subtitle">{{ site.tagline }}</p></div>
   <div class="cover-bottom"><span>MAGAZINE</span><span>READING · LIFE · STORY</span></div></section>
-  
+
 <section class="home-intro">
   <p class="section-label">LATEST ISSUE</p>
-  <h1>초록 VOL.01</h1>
-  <p class="intro-text">페이지<br>준비 중.</p><a href="issues/vol01.html" class="text-link">READ ISSUE →</a>
+  {%- if latest %}
+  <h1>{{ latest.title }}</h1>
+  <p class="intro-text">{{ latest.subtitle }}</p><a href="{{ latest.url | relative_url }}" class="text-link">READ ISSUE →</a>
+  {%- else %}
+  <h1>첫 호 준비 중</h1>
+  <p class="intro-text">곧 만나요.</p>
+  {%- endif %}
 </section>
-  
+
 <section class="home-stories">
   <div class="section-heading"><div><p class="section-label">STORIES</p><h2>이야기</h2></div>
-    <a href="stories.html" class="text-link">VIEW ALL →</a></div>
-  
+    <a href="{{ '/stories.html' | relative_url }}" class="text-link">VIEW ALL →</a></div>
+
 <div class="story-preview-grid">
-  <article class="story-preview"><div class="story-number">01</div>
-    <h3>늦게 알아서 아쉬운 것들</h3>
-    <p>많이 안다고 꼭 행복할까?</p>
-    <a href="stories/story01.html">READ →</a></article>
-  
-<article class="story-preview"><div class="story-number">02</div>
-  <h3>자기애, 자기효능, 자긍심</h3>
-  <p>나라는 이유로 나를 사랑할 수 있을까?</p>
-  <a href="stories/story02.html">READ →</a></article></div></section>
-</main>
-  
-<footer class="site-footer"><img src="logo.svg" alt="초록"><p>© 2026 초록 Magazine</p></footer>
-<script src="script.js"></script></body></html>
+  {%- for story in stories %}
+  <article class="story-preview"><div class="story-number">{{ story.number }}</div>
+    <h3>{{ story.title }}</h3>
+    <p>{{ story.description }}</p>
+    <a href="{{ story.url | relative_url }}">READ →</a></article>
+  {%- endfor %}
+</div></section>

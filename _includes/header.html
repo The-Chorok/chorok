@@ -1,0 +1,16 @@
+<header class="site-header"><a href="{{ '/' | relative_url }}" class="brand"><img src="{{ '/logo.svg' | relative_url }}" alt="초록 로고"><span>{{ site.title }}</span></a>
+<button class="menu-button" id="menuButton" aria-label="메뉴 열기"><span></span><span></span><span></span></button></header>
+{%- assign published_issues = site.issues | sort: "number" %}
+<nav class="category-nav">
+  <a href="{{ '/' | relative_url }}"{% if page.nav == 'home' %} class="active"{% endif %}>Home</a>
+  <a href="{{ '/chorok.html' | relative_url }}"{% if page.nav == 'chorok' %} class="active"{% endif %}>초록</a>
+  <a href="{{ '/stories.html' | relative_url }}"{% if page.nav == 'stories' %} class="active"{% endif %}>이야기</a>
+</nav>
+<aside class="side-menu" id="sideMenu"><div class="side-menu-inner"><p class="menu-label">MENU</p>
+  <a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/chorok.html' | relative_url }}">초록</a><a href="{{ '/stories.html' | relative_url }}">이야기</a>
+  {%- if published_issues.size > 0 %}<hr>
+  <p class="menu-label">ARCHIVE</p>
+  {%- for issue in published_issues %}<a href="{{ issue.url | relative_url }}">{{ issue.label }}</a>{% endfor %}
+  {%- endif %}
+</div></aside>
+<div class="menu-overlay" id="menuOverlay"></div>
