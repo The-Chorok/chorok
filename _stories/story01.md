@@ -2,7 +2,7 @@
 title: 늦게 알아서 아쉬운 것들
 number: "01"
 category: ESSAY
-display_date: "2026.09"
+date: 2026-09-09
 issue: vol01
 description: 많이 안다고 꼭 행복할까?
 image: /assets/images/essay/essay01_001.jpg

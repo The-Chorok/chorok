@@ -2,7 +2,7 @@
 title: 글 제목
 number: "03"
 category: ESSAY
-display_date: "2027.01"
+date: 2027-01-15
 issue: vol01
 description: 목록에 보일 한 줄 소개 (질문 형태도 좋아요)
 image: /assets/images/essay/essay03_001.jpg

@@ -5,6 +5,7 @@ category: ESSAY
 issue: vol01
 description: 나라는 이유로 나를 사랑할 수 있을까?
 # 쓰는 중이라 사이트에 안 보임. 다 쓰면 아래 줄을 지우거나 true로 바꾸기
+# 공개할 때 date: 2027-01-15 처럼 날짜 한 줄 넣기
 published: false
 ---
 
