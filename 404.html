@@ -1,0 +1,42 @@
+---
+layout: default
+title: 페이지를 찾을 수 없어요
+permalink: /404.html
+sitemap: false
+---
+<section class="notfound">
+  <svg class="nf-clover" viewBox="-110 -120 220 250" role="img" aria-label="두리번거리는 초록">
+    <defs>
+      <path id="nf-leaf" d="M0,0 C-6,-8 -40,-28 -40,-54 C-40,-72 -21,-80 -9,-72 C-4,-69 -1,-65 0,-62 C1,-65 4,-69 9,-72 C21,-80 40,-72 40,-54 C40,-28 6,-8 0,0 Z"/>
+    </defs>
+    <ellipse class="nf-shadow" cx="18" cy="120" rx="38" ry="5"/>
+    <g class="nf-sway">
+      <path class="nf-stem" d="M2,6 C6,40 30,70 18,116"/>
+      <path class="nf-sprout" d="M16,92 C30,84 42,86 46,92 C38,98 26,98 16,92 Z"/>
+      <use href="#nf-leaf" class="nf-leaf" transform="rotate(120)"/>
+      <use href="#nf-leaf" class="nf-leaf" transform="rotate(240)"/>
+      <use href="#nf-leaf" class="nf-leaf nf-top"/>
+      <path class="nf-vein" d="M0,0 L0,-22 M0,0 L19,11 M0,0 L-19,11"/>
+      <circle class="nf-heart" cx="0" cy="0" r="5"/>
+      <g class="nf-face">
+        <g class="nf-eyes">
+          <ellipse cx="-12" cy="-44" rx="4" ry="5.5"/>
+          <ellipse cx="12" cy="-44" rx="4" ry="5.5"/>
+        </g>
+        <circle class="nf-glint" cx="-10.6" cy="-46" r="1.4"/>
+        <circle class="nf-glint" cx="13.4" cy="-46" r="1.4"/>
+        <ellipse class="nf-blush" cx="-23" cy="-34" rx="6" ry="3.5"/>
+        <ellipse class="nf-blush" cx="23" cy="-34" rx="6" ry="3.5"/>
+        <path class="nf-mouth" d="M-5,-33 Q0,-28 5,-33"/>
+      </g>
+    </g>
+  </svg>
+
+  <p class="section-label">404 · NOT FOUND</p>
+  <h1>앗, 길을 잃었어요</h1>
+  <p class="nf-text">찾으시는 페이지가 없거나, 아직 쓰는 중인 글이에요.<br>초록이 집으로 안내해 드릴게요.</p>
+  <div class="nf-links">
+    <a href="{{ '/' | relative_url }}" class="nf-button">홈으로</a>
+    <a href="{{ '/stories.html' | relative_url }}" class="text-link">이야기 보러 가기 →</a>
+  </div>
+</section>

@@ -782,3 +782,111 @@ body{
 .story-body blockquote{
   color:#45463f;
 }
+
+
+/* =========================
+   404 (페이지 없음) — 두리번거리는 초록
+========================= */
+
+.notfound{
+  min-height:100vh;
+  padding:150px 25px 90px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.notfound h1{
+  margin:6px 0 0;
+  font-size:clamp(30px,5vw,44px);
+  font-weight:500;
+  letter-spacing:-.02em;
+}
+
+.nf-text{
+  color:var(--muted);
+  word-break:keep-all;
+  margin:18px 0 34px;
+}
+
+.nf-links{
+  display:flex;
+  gap:26px;
+  align-items:center;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.nf-button{
+  font-family:Pretendard,Arial,sans-serif;
+  font-size:13px;
+  letter-spacing:.08em;
+  color:#fff;
+  background:var(--green);
+  padding:11px 26px;
+  border-radius:99px;
+  transition:transform .2s, background .2s;
+}
+
+.nf-button:hover{
+  background:#168541;
+  transform:translateY(-2px);
+}
+
+.nf-clover{
+  width:190px;
+  height:auto;
+  margin-bottom:26px;
+  overflow:visible;
+}
+
+.nf-leaf{ fill:#2f9a57; }
+.nf-top{ fill:#38a862; }
+.nf-vein{ stroke:#a8d8b6; stroke-width:2.5; stroke-linecap:round; fill:none; opacity:.8; }
+.nf-heart{ fill:#a8d8b6; }
+.nf-stem{ stroke:#168541; stroke-width:8; stroke-linecap:round; fill:none; }
+.nf-sprout{ fill:#5bb97c; }
+.nf-shadow{ fill:#292a25; opacity:.08; }
+.nf-eyes{ fill:#1f3d2a; }
+.nf-glint{ fill:#fff; }
+.nf-blush{ fill:#f4a6a6; opacity:.75; }
+.nf-mouth{ stroke:#1f3d2a; stroke-width:2.4; stroke-linecap:round; fill:none; }
+
+/* 살랑살랑 + 두리번 + 깜빡 */
+.nf-sway{
+  transform-box:view-box;
+  transform-origin:18px 116px;
+  animation:nf-sway 3.2s ease-in-out infinite;
+}
+
+.nf-face{
+  animation:nf-look 6s ease-in-out infinite;
+}
+
+.nf-eyes{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:nf-blink 4.5s infinite;
+}
+
+@keyframes nf-sway{
+  0%,100%{ transform:rotate(-4deg); }
+  50%{ transform:rotate(4deg); }
+}
+
+@keyframes nf-look{
+  0%,20%,100%{ transform:translateX(0); }
+  30%,45%{ transform:translateX(-4px); }
+  60%,75%{ transform:translateX(4px); }
+}
+
+@keyframes nf-blink{
+  0%,92%,100%{ transform:scaleY(1); }
+  95%{ transform:scaleY(.1); }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .nf-sway,.nf-face,.nf-eyes{ animation:none; }
+}
