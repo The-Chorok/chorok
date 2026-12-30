@@ -1,75 +1,10 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  viewBox="0 0 200 230"
-  width="200"
-  height="230"
->
-  <!-- <초록> geometric clover -->
-  <g
-    fill="none"
-    stroke="#3A9D45"
-    stroke-width="10"
-    stroke-linejoin="round"
-    stroke-linecap="round"
-  >
-
-    <!-- TOP LEAF -->
-    <path d="
-      M 100 18
-      L 133 42
-      L 128 82
-      L 100 105
-      L 72 82
-      L 67 42
-      Z
-    "/>
-
-    <!-- LEFT LEAF -->
-    <path d="
-      M 27 78
-      L 61 60
-      L 91 88
-      L 70 118
-      L 35 106
-      Z
-    "/>
-
-    <!-- RIGHT LEAF -->
-    <path d="
-      M 173 78
-      L 139 60
-      L 109 88
-      L 130 118
-      L 165 106
-      Z
-    "/>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 60 520 610" width="520" height="610" role="img" aria-label="초록">
+  <title>초록</title>
+  <g fill="none" stroke="#168541" stroke-width="24" stroke-linejoin="round" stroke-linecap="butt">
+    <polyline points="341,309 283,262 264,154 360,86 456,154 437,262 322,356"/>
+    <polyline points="316,382 252,482 146,457 125,338 210,276 360,389 360,552"/>
+    <polyline points="366,326 403,374 468,482 574,457 595,338 510,276 403,356"/>
+    <polyline points="379,375 360,389"/>
   </g>
-
-  <!-- PEN / STEM -->
-<path
-  d="
-    M 96 101
-    L 103 101
-    L 103 185
-    L 96 185
-    Z
-  "
-  fill="#3A9D45"
-/>
-
-  <!-- FOUNTAIN PEN NIB -->
-<path
-    d="
-      M 100 101
-      L 100 177
-      L 91 201
-      L 100 219
-      L 109 201
-      L 100 177
-      Z
-    "
-    fill="#3A9D45"
-  />
-
+  <polygon fill="#168541" points="348,549 372,549 383.5,588 360,662 336.5,588"/>
 </svg>
