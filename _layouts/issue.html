@@ -20,6 +20,8 @@ layout: default
   <h2>{{ page.contents_title | default: "이번 호" }}</h2>
   {%- for story in issue_stories %}
   <a href="{{ story.url | relative_url }}"><span>{{ story.number }}</span>{{ story.title }}</a>
+  {%- else %}
+  <p class="empty-note">아직 글이 없어요.</p>
   {%- endfor %}
 </section>
 

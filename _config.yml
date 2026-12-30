@@ -8,6 +8,8 @@ lang: ko_KR
 timezone: Asia/Seoul
 url: https://the-chorok.github.io
 baseurl: /chorok
+# 날짜가 미래인 글도 바로 공개 (숨기려면 published: false)
+future: true
 copyright: © 2026 초록 Magazine
 
 # 공유 미리보기(카톡·SNS)에 기본으로 쓰는 그림
