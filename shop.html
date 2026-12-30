@@ -1,0 +1,22 @@
+---
+layout: default
+title: SHOP
+nav: shop
+description: <초록>이 만드는 물건들.
+---
+<section class="category-header"><p class="section-label">CHOROK GOODS</p><h1>SHOP</h1><p>&lt;초록&gt;이 만드는 물건들.</p></section>
+<section class="shop-list">
+{%- assign items = site.shop | sort: "date" | reverse %}
+{%- for item in items %}
+  <a class="shop-card" href="{{ item.url | relative_url }}">
+    <img src="{{ item.cover | relative_url }}" alt="{{ item.cover_alt }}">
+    <div class="shop-card-info">
+      <p class="story-category">{{ item.kind }}</p>
+      <h2>{{ item.title }}</h2>
+      <p>{{ item.description }}</p>
+      <p class="shop-price">{{ item.price }}</p>
+      <span class="text-link">{% if item.preorder_url and item.preorder_url != "" %}프리오더 신청하기 →{% else %}자세히 보기 →{% endif %}</span>
+    </div>
+  </a>
+{%- endfor %}
+</section>

@@ -1,0 +1,57 @@
+---
+title: Sternen
+kind: NOTEBOOK
+description: 별자리를 눌러 새긴 메탈 양장 노트.
+price: 15,000원
+date: 2026-12-30
+folder: sternen
+cover: /assets/images/shop/sternen/hero-silver.webp
+cover_alt: 벽에 기댄 실버 노트와 책상 위에 놓인 실버 노트
+image: /assets/images/shop/sternen/og.jpg
+# 프리오더 신청 주소(구글폼 등)를 따옴표 안에 넣으면 버튼이 '프리오더 신청하기'로 바뀌어요
+preorder_url: ""
+colors:
+  - { id: silver, name: 실버, dot: "linear-gradient(135deg,#8f9498,#f7f8f8 50%,#a9aeb1)" }
+  - { id: butter, name: 메탈릭 버터, dot: "linear-gradient(135deg,#c9ae6a,#fff3cb 50%,#d8c07f)" }
+  - { id: teal, name: 메탈릭 틸, dot: "linear-gradient(135deg,#0a4b52,#4fc0c6 50%,#0f6a72)" }
+  - { id: black, name: 메탈릭 블랙, dot: "linear-gradient(135deg,#0c0d0f,#7b8188 50%,#1d1f22)" }
+  - { id: brown, name: 메탈릭 브라운, dot: "linear-gradient(135deg,#3a1f13,#b98a70 50%,#54301f)" }
+---
+<section class="product-body">
+  <div class="product-row">
+    <img data-shot="macro" src="{{ '/assets/images/shop/sternen/macro-silver.webp' | relative_url }}" alt="표지에 눌러 새긴 별자리 확대" loading="lazy">
+    <div>
+      <h2>세 잎 클로버를 닮은 별자리</h2>
+      <p>물병자리에서 물병에 해당하는 별 네 개입니다. 가운데 별에서 세 갈래로 뻗은 모습이 &lt;초록&gt;의 세 잎 클로버와 닮았습니다.</p>
+      <svg class="product-stars" viewBox="-72 -64 150 128" role="img" aria-label="세 잎 클로버 위에 겹친 물병자리의 별 네 개"><path class="ps-leaf" d="M-2.5 0.0C-2.2 38.3 36.3 68.6 54.8 45.1C73.3 21.6 34.8 -8.7 -2.5 0.0ZM-2.5 0.0C-20.4 -19.3 -54.0 -16.8 -52.5 3.7C-51.0 24.2 -17.4 21.7 -2.5 0.0ZM-2.5 0.0C25.5 -1.9 46.0 -31.4 28.0 -43.9C10.0 -56.4 -10.5 -26.9 -2.5 0.0Z"/><path class="ps-line" d="M-2.5 0L44.5 37M-2.5 0L-43.5 3M-2.5 0L22.5 -36"/><g class="ps-star"><circle cx="-2.5" cy="0" r="5"/><circle cx="44.5" cy="37" r="4.4"/><circle cx="-43.5" cy="3" r="4.4"/><circle cx="22.5" cy="-36" r="4.4"/></g></svg>
+      <p>잉크도 박도 없이 눌린 깊이만으로 새겨, 빛이 닿는 각도에 따라 드러났다 숨습니다.</p>
+    </div>
+  </div>
+
+  <div class="product-row">
+    <img data-shot="open" src="{{ '/assets/images/shop/sternen/open-silver.webp' | relative_url }}" alt="평평하게 펼친 아이보리색 무지 노트와 가름끈" loading="lazy">
+    <div>
+      <h2>활짝 펼쳐지는 빈 종이</h2>
+      <p>종이 묶음을 실로 꿰맨 실제본이라 가운데까지 평평하게 펼쳐집니다. 속지는 눈이 편한 아이보리색이고, 줄도 칸도 없습니다.</p>
+      <p>결이 매끈하고 부드러워 만년필, 사인펜, 수성펜, 유성펜으로 쓸 수 있습니다.</p>
+    </div>
+  </div>
+
+  <div class="product-lineup">
+    <h2>다섯 가지 금속빛</h2>
+    <ul>{% for c in page.colors %}<li><img src="{{ '/assets/images/shop/sternen/front-' | append: c.id | append: '.webp' | relative_url }}" alt="{{ c.name }} 앞표지" loading="lazy"><span>{{ c.name }}</span></li>{% endfor %}</ul>
+  </div>
+
+  <div class="product-spec">
+    <h2>제품 정보</h2>
+    <dl>
+      <div><dt>크기</dt><dd>95 × 135mm (여권보다 약간 큰 크기)</dd></div>
+      <div><dt>표지</dt><dd>유광 메탈 포일 양장, 둥근 모서리, 상단 별자리 음각</dd></div>
+      <div><dt>속지</dt><dd>아이보리색 무지, 160쪽 예정</dd></div>
+      <div><dt>제본</dt><dd>실제본</dd></div>
+      <div><dt>구성</dt><dd>고무 밴드, 가름끈</dd></div>
+      <div><dt>가격</dt><dd>{{ page.price }}</dd></div>
+    </dl>
+    <p class="product-note">사진은 제작 전에 만든 3D 이미지입니다. 실제 제품은 색과 질감이 다를 수 있고, 세부 사양은 제작하면서 조금 바뀔 수 있습니다.</p>
+  </div>
+</section>

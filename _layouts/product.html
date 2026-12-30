@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- assign first = page.colors | first %}
+{%- assign base = '/assets/images/shop/' | append: page.folder | append: '/' | relative_url %}
+<article class="product-page" id="product" data-base="{{ base }}">
+  <section class="product-top">
+    <img class="product-hero" data-shot="hero" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt }}">
+    <div class="product-info">
+      <p class="section-label">{{ page.kind }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="product-desc">{{ page.description }}</p>
+      <p class="shop-price">{{ page.price }}</p>
+      <p class="product-color">색상 <span id="colorName" aria-live="polite">{{ first.name }}</span></p>
+      <div class="product-colors">
+        {%- for c in page.colors %}
+        <button type="button" data-color="{{ c.id }}" data-name="{{ c.name }}" aria-label="{{ c.name }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" style="background:{{ c.dot }}"></button>
+        {%- endfor %}
+      </div>
+      {%- if page.preorder_url and page.preorder_url != "" %}
+      <a class="product-buy" href="{{ page.preorder_url }}" target="_blank" rel="noopener">프리오더 신청하기</a>
+      {%- else %}
+      <p class="product-soon">프리오더 준비 중입니다</p>
+      {%- endif %}
+    </div>
+  </section>
+  {{ content }}
+</article>
+<script>
+{
+  const product=document.getElementById("product");
+  const shots=product.querySelectorAll("[data-shot]"),buttons=product.querySelectorAll("[data-color]");
+  buttons.forEach(b=>b.addEventListener("click",()=>{
+    buttons.forEach(o=>o.setAttribute("aria-pressed",o===b));
+    document.getElementById("colorName").textContent=b.dataset.name;
+    shots.forEach(i=>{i.src=product.dataset.base+i.dataset.shot+"-"+b.dataset.color+".webp";});
+    const hero=product.querySelector(".product-hero");
+    hero.alt="벽에 기댄 노트와 책상 위에 놓인 노트, "+b.dataset.name;
+  }));
+}
+</script>
