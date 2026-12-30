@@ -11,7 +11,7 @@ note_title: 조금 다른 하루
 contents_title: 이번 호
 end_title: 다음 이야기를 기다리며.
 # 초고 작성 중이라 사이트에 안 보임. 다 쓰면 아래 줄을 지우거나 true로 바꾸기
-published: true
+published: false
 ---
 
 같은 하루도 바라보는 방법에 따라 전혀 다른 모습이 됩니다.
