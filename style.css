@@ -1098,6 +1098,17 @@ body{
   grid-template-columns:repeat(4,minmax(0,1fr));
 }
 
+/* 색마다 A5와 패스포트를 실제 비율로 위아래에 */
+.product-lineup-sizes img{
+  display:block;
+  width:100%;
+}
+
+.product-lineup-sizes img+img{
+  width:61.3%;
+  margin-top:-47%; /* 사진 위쪽의 투명한 여백만큼 당김 */
+}
+
 .product-page figure{
   margin:0;
 }

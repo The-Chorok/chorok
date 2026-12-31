@@ -6,14 +6,17 @@ price: 가격 미정
 date: 2026-12-31 12:00:00 +0900
 folder: serendipity
 cover: /assets/images/shop/serendipity/hero-blue.webp
-cover_alt: 클로버와 글자가 있는 작은 노트가 클로버만 있는 큰 노트에 기대어 있는 모습, 파스텔 블루
+cover_alt: 클로버와 글자가 있는 작은 노트가 클로버만 있는 큰 노트에 기대어 있는 모습, Fantasy Sky
 hero_alt: 클로버와 글자가 있는 작은 노트가 클로버만 있는 큰 노트에 기대어 있는 모습
 image: /assets/images/shop/serendipity/og.jpg
 # 프리오더 신청 주소(구글폼 등)를 따옴표 안에 넣으면 버튼이 '프리오더 신청하기'로 바뀌어요
 preorder_url: ""
 colors:
-  - { id: blue, name: 파스텔 블루, dot: "#cadaea" }
-  - { id: pink, name: 파스텔 핑크, dot: "#f3cdca" }
+  - { id: blue, name: Fantasy Sky, dot: "#cadaea" }
+  - { id: pink, name: Romantic Dream, dot: "#f3cdca" }
+  - { id: sand, name: Cozy Sand, dot: "#e0cbad" }
+  - { id: lavender, name: Silk Butterfly, dot: "#cfc2e0" }
+  - { id: charcoal, name: Titanium Rock, dot: "#6a6966" }
 ---
 {%- assign dir = '/assets/images/shop/serendipity/' | relative_url %}
 <section class="product-body">
@@ -72,21 +75,16 @@ colors:
     </div>
   </div>
 
-  <div>
-    <h2>두 가지 색</h2>
-    <div class="product-pair">{% for c in page.colors %}
-      <div class="product-sizes">
-        <figure><img src="{{ dir }}front-{{ c.id }}.webp" alt="{{ c.name }} A5 앞표지" loading="lazy"><figcaption>{{ c.name }}<br>A5</figcaption></figure>
-        <figure><img src="{{ dir }}frontS-{{ c.id }}.webp" alt="{{ c.name }} 패스포트 앞표지" loading="lazy"><figcaption>{{ c.name }}<br>패스포트</figcaption></figure>
-      </div>{% endfor %}
-    </div>
+  <div class="product-lineup product-lineup-sizes">
+    <h2>다섯 가지 색</h2>
+    <ul>{% for c in page.colors %}<li><img src="{{ dir }}front-{{ c.id }}.webp" alt="{{ c.name }} A5 앞표지" loading="lazy"><img src="{{ dir }}frontS-{{ c.id }}.webp" alt="{{ c.name }} 패스포트 앞표지" loading="lazy"><span>{{ c.name }}</span></li>{% endfor %}</ul>
   </div>
 
   <div class="product-spec">
     <h2>제품 정보</h2>
     <dl>
       <div><dt>크기</dt><dd>A5 (148 × 210mm), 패스포트 (88 × 125mm)</dd></div>
-      <div><dt>표지</dt><dd>Gmund Colors Matt 62 (파스텔 블루), 11 (파스텔 핑크)</dd></div>
+      <div><dt>표지</dt><dd>Gmund Colors Matt 62 (Fantasy Sky), 11 (Romantic Dream), 27 (Cozy Sand), 68 (Silk Butterfly), 57 (Titanium Rock)</dd></div>
       <div><dt>음각</dt><dd>A5는 클로버, 패스포트는 클로버와 serendipity. 앞표지에만 있습니다</dd></div>
       <div><dt>속지</dt><dd>무지, 그리드</dd></div>
       <div><dt>제본</dt><dd>실제본</dd></div>
