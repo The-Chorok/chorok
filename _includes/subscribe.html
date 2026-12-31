@@ -1,0 +1,20 @@
+{%- comment -%}
+  구독 칸: 홈과 글·호의 맨 아래에 나옴
+  _config.yml 의 subscribe_url 에 구글폼 주소를 넣으면 '메일로 소식 받기' 버튼이 생김
+{%- endcomment -%}
+<section class="subscribe">
+  <p class="section-label">SUBSCRIBE</p>
+  <h2>다음 초록을 기다린다면</h2>
+  {%- if site.subscribe_url and site.subscribe_url != "" %}
+  <p class="subscribe-text">새 호가 나오면 메일로 알려드려요.</p>
+  <div class="subscribe-links">
+    <a class="subscribe-button" href="{{ site.subscribe_url }}" target="_blank" rel="noopener">메일로 소식 받기</a>
+    <a class="subscribe-insta" href="https://www.instagram.com/{{ site.instagram }}/" target="_blank" rel="noopener">인스타그램 @{{ site.instagram }}</a>
+  </div>
+  {%- else %}
+  <p class="subscribe-text">새 글과 새 호 소식을 인스타그램에서 전해요.</p>
+  <div class="subscribe-links">
+    <a class="subscribe-button" href="https://www.instagram.com/{{ site.instagram }}/" target="_blank" rel="noopener">인스타그램 @{{ site.instagram }}</a>
+  </div>
+  {%- endif %}
+</section>
