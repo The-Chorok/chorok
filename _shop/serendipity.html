@@ -1,0 +1,97 @@
+---
+title: Serendipity
+kind: NOTEBOOK
+description: 우연한 발견을 위해, 무엇이든 자유롭게 쓰는 노트.
+price: 가격 미정
+date: 2026-12-31 12:00:00 +0900
+folder: serendipity
+cover: /assets/images/shop/serendipity/hero-blue.webp
+cover_alt: 클로버와 글자가 있는 작은 노트가 클로버만 있는 큰 노트에 기대어 있는 모습, 파스텔 블루
+hero_alt: 클로버와 글자가 있는 작은 노트가 클로버만 있는 큰 노트에 기대어 있는 모습
+image: /assets/images/shop/serendipity/og.jpg
+# 프리오더 신청 주소(구글폼 등)를 따옴표 안에 넣으면 버튼이 '프리오더 신청하기'로 바뀌어요
+preorder_url: ""
+colors:
+  - { id: blue, name: 파스텔 블루, dot: "#cadaea" }
+  - { id: pink, name: 파스텔 핑크, dot: "#f3cdca" }
+---
+{%- assign dir = '/assets/images/shop/serendipity/' | relative_url %}
+<section class="product-body">
+  <div class="product-row">
+    <img data-shot="touch" src="{{ dir }}touch-blue.webp" alt="세잎클로버 아래로 serendipity 글자가 하나씩 흩어져 새겨진 패스포트 앞표지" loading="lazy">
+    <div>
+      <h2>점을 이으면 이름이 됩니다</h2>
+      <p>작은 패스포트 표지에는 글자가 점처럼 흩어져 있습니다. 클로버에서 시작해 하나씩 눈으로 이으면 serendipity, 뜻밖의 발견이라는 단어가 됩니다.</p>
+      <p>일상의 점이 이어져 장면이 되고, 그 장면이 우연한 발견이 되는 순간을 담았습니다.</p>
+    </div>
+  </div>
+
+  <div class="product-row">
+    <img data-shot="clover" src="{{ dir }}clover-blue.webp" alt="A5 앞표지 위쪽 가운데에 눌러 새긴 세잎클로버" loading="lazy">
+    <div>
+      <h2>행운보다 행복</h2>
+      <p>네잎클로버는 행운을, 세잎클로버는 행복을 뜻한다고 합니다. 이 노트의 클로버는 잎이 세 장입니다.</p>
+      <p>행운이 없어도 우리는 행복할 수 있으니까요. 큰 A5 표지에는 그 클로버 하나만 두었습니다.</p>
+    </div>
+  </div>
+
+  <div class="product-row">
+    <img data-shot="dots" src="{{ dir }}dots-blue.webp" alt="패스포트 표지 아래쪽에 새긴 글자와 속지 단면" loading="lazy">
+    <div>
+      <h2>날것 그대로의 종이</h2>
+      <p>표지는 독일 그문드의 무광 종이 Gmund Colors Matt입니다. 코팅으로 덮지 않아 종이의 결이 손끝에 그대로 닿습니다.</p>
+      <p>글자와 클로버는 잉크 없이 작게 눌러 새겼습니다.</p>
+    </div>
+  </div>
+
+  <div class="product-row">
+    <img data-shot="thread" src="{{ dir }}thread-blue.webp" alt="펼친 속지 가운데로 보이는 제본 실" loading="lazy">
+    <div>
+      <h2>실로 꿰맨 속지</h2>
+      <p>접은 종이 묶음을 실로 꿰매어 엮었습니다. 가운데를 펼치면 종이를 잇는 실이 보입니다.</p>
+      <p>메모도, 그림도, 아직 이름 없는 생각도 좋습니다. 아무거나 자유롭게 쓰세요.</p>
+    </div>
+  </div>
+
+  <div>
+    <h2>무지와 그리드</h2>
+    <div class="product-pair">
+      <figure><img data-shot="blank" src="{{ dir }}blank-blue.webp" alt="펼친 무지 속지" loading="lazy"><figcaption>무지</figcaption></figure>
+      <figure><img data-shot="grid" src="{{ dir }}grid-blue.webp" alt="펼친 그리드 속지" loading="lazy"><figcaption>그리드</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="product-row">
+    <div class="product-sizes">
+      <figure><img data-shot="front" src="{{ dir }}front-blue.webp" alt="A5 크기 앞표지" loading="lazy"><figcaption>A5<br>148 × 210mm</figcaption></figure>
+      <figure><img data-shot="frontS" src="{{ dir }}frontS-blue.webp" alt="패스포트 크기 앞표지" loading="lazy"><figcaption>패스포트<br>88 × 125mm</figcaption></figure>
+    </div>
+    <div>
+      <h2>두 가지 크기</h2>
+      <p>책상에서 넉넉하게 쓰는 A5에는 클로버만, 어디서든 바로 꺼내 쓰는 패스포트에는 클로버와 글자를 새겼습니다. 뒤표지는 둘 다 비워 두었습니다.</p>
+    </div>
+  </div>
+
+  <div>
+    <h2>두 가지 색</h2>
+    <div class="product-pair">{% for c in page.colors %}
+      <div class="product-sizes">
+        <figure><img src="{{ dir }}front-{{ c.id }}.webp" alt="{{ c.name }} A5 앞표지" loading="lazy"><figcaption>{{ c.name }}<br>A5</figcaption></figure>
+        <figure><img src="{{ dir }}frontS-{{ c.id }}.webp" alt="{{ c.name }} 패스포트 앞표지" loading="lazy"><figcaption>{{ c.name }}<br>패스포트</figcaption></figure>
+      </div>{% endfor %}
+    </div>
+  </div>
+
+  <div class="product-spec">
+    <h2>제품 정보</h2>
+    <dl>
+      <div><dt>크기</dt><dd>A5 (148 × 210mm), 패스포트 (88 × 125mm)</dd></div>
+      <div><dt>표지</dt><dd>Gmund Colors Matt 62 (파스텔 블루), 11 (파스텔 핑크)</dd></div>
+      <div><dt>음각</dt><dd>A5는 클로버, 패스포트는 클로버와 serendipity. 앞표지에만 있습니다</dd></div>
+      <div><dt>속지</dt><dd>무지, 그리드</dd></div>
+      <div><dt>제본</dt><dd>실제본</dd></div>
+      <div><dt>가격</dt><dd>{{ page.price }}</dd></div>
+    </dl>
+    <p class="product-note">사진은 제작 전에 만든 3D 이미지입니다. 실제 제품은 색과 질감이 다를 수 있고, 세부 사양은 제작하면서 조금 바뀔 수 있습니다.</p>
+  </div>
+</section>

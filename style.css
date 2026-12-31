@@ -962,6 +962,11 @@ body{
   margin:10px 0 20px;
 }
 
+/* 긴 제품 이름은 칸을 넘지 않게 조금 작게 */
+.product-info h1.long{
+  font-size:clamp(45px,5.6vw,80px);
+}
+
 .product-desc{
   color:var(--muted);
   font-size:18px;
